@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Drone Output Files
+photos/
+videos/
+*.png
+*.jpg
+*.jpeg
+*.avi
+*.mp4
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Project specific
+*.bak
+temp/
+tmp/
